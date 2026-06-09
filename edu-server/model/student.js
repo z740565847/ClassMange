@@ -12,7 +12,7 @@ class StudentModel extends BaseDB {
 
   // 扩展：根据班级查询学生
   async findByClass(classes) {
-    const sql = `SELECT sid,sname FROM student WHERE cid = ?`;
+    const sql = `SELECT sid,sname,gender FROM student WHERE cid = ?`;
     return await this.exec(sql, [classes]);
   }
 

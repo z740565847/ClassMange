@@ -103,6 +103,7 @@ app.use("/api/preview", require("./routes/preview"));
 app.use("/api/download", require("./routes/download"));
 app.use("/api/analysis", upload.single('file'), require("./routes/analysis"));
 app.use("/api/comparison", require("./routes/comparison"));
+app.use("/api/seats", require("./routes/seat"));
 
 // 启动服务器，监听指定端口
 app.listen(PORT, HOST, () => {});

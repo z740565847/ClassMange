@@ -51,6 +51,12 @@ const routes = [
 		component: () => import("../views/PaperComparison.vue"),
 		meta: { title: "试卷对比分析" },
 	},
+	{
+		path: "/seat",
+		name: "Seat",
+		component: () => import("../views/SeatArrangement.vue"),
+		meta: { title: "排座位" },
+	},
 ];
 
 const router = createRouter({

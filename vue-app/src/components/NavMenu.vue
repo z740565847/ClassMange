@@ -38,12 +38,18 @@
         </el-icon>
         <span>班级管理</span>
       </el-menu-item>
+      <el-menu-item index="/seat">
+        <el-icon class="menu-icon">
+          <Grid />
+        </el-icon>
+        <span>排座位</span>
+      </el-menu-item>
     </el-menu>
   </div>
 </template>
 
 <script setup>
-  import { User, Document, ChatDotRound, EditPen, Notebook, DataLine } from '@element-plus/icons-vue';
+  import { User, Document, ChatDotRound, EditPen, Notebook, DataLine, Grid } from '@element-plus/icons-vue';
 </script>
 
 <style scoped>
